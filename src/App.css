@@ -1,0 +1,98 @@
+/* Center the whole app */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding-top: 60px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Outer container */
+.outerDiv {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+/* Form styling */
+form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+form input {
+  flex: 1;
+  height: 45px;
+  padding: 0 14px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input:focus {
+  border-color: #4a90e2;
+}
+
+form button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 18px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background: #357ab7;
+  transform: scale(1.05);
+}
+
+/* Task list */
+.outerDiv ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.outerDiv ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #333;
+  transition: background 0.3s;
+}
+
+.outerDiv ul li:hover {
+  background: rgba(255, 255, 255, 1);
+}
+
+/* Delete button */
+.outerDiv ul li button {
+  background: #ff4d4f;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.outerDiv ul li button:hover {
+  background: #e60023;
+  transform: scale(1.1);
+}
+
